@@ -1,0 +1,7 @@
+{
+  "name": "Photographic Report",
+  "description": "Crie relatórios fotográficos profissionais com facilidade, suporte a câmera, galeria e exportação em PDF.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
